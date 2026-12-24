@@ -31,7 +31,7 @@ jobs:
           git config user.email "noreply@freebuff.com"
           find . -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
           cp -a /tmp/src/. .
-          rm -f .github/workflows/sync.yml
+          rm -f .github/workflows/sync.yml .github/workflows/android-build.yml
           git add -A
           git commit -m "Add Android app and Play Store kit for StudyMate 2027"
           git push origin HEAD:main
