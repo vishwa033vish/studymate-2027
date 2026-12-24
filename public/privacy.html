@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f4f0e6" />
+    <meta
+      name="description"
+      content="Privacy policy for StudyMate 2027. The app stores your study data on your device and collects no personal data."
+    />
+    <title>Privacy Policy — StudyMate 2027</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <style>
+      @font-face {
+        font-family: "DM Sans";
+        font-style: normal;
+        font-weight: 400 700;
+        font-display: swap;
+        src: url("./fonts/dm-sans-latin.woff2") format("woff2");
+      }
+
+      @font-face {
+        font-family: "Fraunces";
+        font-style: normal;
+        font-weight: 500 600;
+        font-display: swap;
+        src: url("./fonts/fraunces-latin.woff2") format("woff2");
+      }
+
+      @font-face {
+        font-family: "Fraunces";
+        font-style: italic;
+        font-weight: 500;
+        font-display: swap;
+        src: url("./fonts/fraunces-italic-latin.woff2") format("woff2");
+      }
+
+      :root {
+        --bg: #f4f0e6;
+        --surface: #fffdf8;
+        --ink: #16241d;
+        --ink-2: #173326;
+        --muted: #5f6f64;
+        --line: #e3dbc9;
+        --lime: #c9f26b;
+        --coral: #f56f4b;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background:
+          radial-gradient(circle at 95% 0%, rgba(201, 242, 107, 0.3), transparent 34rem),
+          var(--bg);
+        color: var(--ink);
+        font-family: "DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+        font-size: 16px;
+        line-height: 1.65;
+      }
+
+      .page {
+        width: min(760px, 100%);
+        margin: 0 auto;
+        padding: 28px 20px 48px;
+      }
+
+      .topbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        margin-bottom: 30px;
+      }
+
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        color: var(--ink-2);
+        text-decoration: none;
+      }
+
+      .brand-mark {
+        display: grid;
+        width: 38px;
+        height: 38px;
+        place-items: center;
+        border-radius: 12px;
+        background: linear-gradient(135deg, #1f3d2d, #0d1d16);
+        color: var(--lime);
+        font-family: "Fraunces", Georgia, serif;
+        font-size: 23px;
+        font-weight: 600;
+        line-height: 1;
+      }
+
+      .brand-name {
+        font-weight: 700;
+        letter-spacing: -0.01em;
+      }
+
+      .brand-year {
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+      }
+
+      .back-link {
+        color: var(--ink-2);
+        font-size: 13px;
+        font-weight: 600;
+        text-decoration: none;
+      }
+
+      .back-link:hover {
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+
+      .card {
+        padding: clamp(24px, 5vw, 46px);
+        border: 1px solid var(--line);
+        border-radius: 28px;
+        background: var(--surface);
+        box-shadow: 0 24px 60px -44px rgba(22, 36, 29, 0.45);
+      }
+
+      .kicker {
+        margin: 0 0 12px;
+        color: var(--coral);
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+      }
+
+      h1 {
+        margin: 0;
+        color: var(--ink-2);
+        font-family: "Fraunces", Georgia, serif;
+        font-size: clamp(32px, 6vw, 46px);
+        font-weight: 560;
+        letter-spacing: -0.025em;
+        line-height: 1.08;
+      }
+
+      h1 em {
+        color: #42632f;
+        font-style: italic;
+        font-weight: 500;
+      }
+
+      .updated {
+        margin: 14px 0 26px;
+        color: var(--muted);
+        font-size: 13px;
+      }
+
+      .summary {
+        margin: 0 0 30px;
+        padding: 18px 20px;
+        border-left: 4px solid var(--lime);
+        border-radius: 0 16px 16px 0;
+        background: #f3f7e6;
+        color: var(--ink-2);
+        font-size: 15px;
+      }
+
+      h2 {
+        margin: 30px 0 8px;
+        color: var(--ink-2);
+        font-family: "Fraunces", Georgia, serif;
+        font-size: 22px;
+        font-weight: 600;
+        line-height: 1.2;
+      }
+
+      p {
+        margin: 0 0 12px;
+      }
+
+      ul {
+        margin: 8px 0 14px;
+        padding-left: 22px;
+      }
+
+      li {
+        margin-bottom: 6px;
+      }
+
+      a {
+        color: #275226;
+        text-underline-offset: 2px;
+      }
+
+      a:hover {
+        color: var(--ink);
+      }
+
+      .footer {
+        margin-top: 24px;
+        color: var(--muted);
+        font-size: 12px;
+        text-align: center;
+      }
+
+      @media (max-width: 480px) {
+        .page {
+          padding: 18px 14px 36px;
+        }
+
+        .card {
+          border-radius: 22px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="page">
+      <header class="topbar">
+        <a class="brand" href="./" aria-label="StudyMate 2027 home">
+          <span class="brand-mark" aria-hidden="true">S</span>
+          <span class="brand-name">StudyMate</span>
+          <span class="brand-year">2027</span>
+        </a>
+        <a class="back-link" href="./">Back to app</a>
+      </header>
+
+      <main class="card">
+        <p class="kicker">Privacy</p>
+        <h1>Your study data <em>stays with you.</em></h1>
+        <p class="updated">Effective date: December 24, 2026</p>
+
+        <p class="summary">
+          StudyMate 2027 is a study planner that works on your device. We do not collect, see, sell, or share your
+          personal data.
+        </p>
+
+        <h2>1. What StudyMate does</h2>
+        <p>
+          StudyMate 2027 helps you plan study tasks, run a focus timer, track focus minutes for the last seven days,
+          and count down to exam dates. It does not need an account, ads, analytics, or a connection to our servers.
+        </p>
+
+        <h2>2. Data we collect</h2>
+        <p>
+          We collect no personal data. The developer does not receive your tasks, subjects, due dates, priorities,
+          exam dates, focus history, device details, or contact information.
+        </p>
+
+        <h2>3. Where your data is saved</h2>
+        <p>
+          The tasks, exams, and focus history that you enter are saved only on your device. In the Android app, this
+          information is kept in the app's private storage. In the web version, it is kept in your browser's local
+          storage.
+        </p>
+        <ul>
+          <li>Your data stays on your device until you delete it in the app, clear the app's storage, or uninstall the app.</li>
+          <li>The Android app does not request internet permission and does not send your data anywhere.</li>
+          <li>We do not keep a copy of your data on any server, and there is no account to delete.</li>
+        </ul>
+
+        <h2>4. Data sharing</h2>
+        <p>
+          We do not sell, rent, trade, or share your data. StudyMate 2027 has no advertising partners, no analytics
+          providers, and no third-party tracking tools.
+        </p>
+
+        <h2>5. Web version hosting</h2>
+        <p>
+          The web version is hosted on GitHub Pages. When you visit that website, GitHub may process basic technical
+          data, such as your IP address and browser type, to deliver the page and keep the service secure. GitHub
+          handles that data under the
+          <a
+            href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+            target="_blank"
+            rel="noopener"
+            >GitHub Privacy Statement</a
+          >. This does not apply to the Android app, which has no internet permission.
+        </p>
+
+        <h2>6. Your choices</h2>
+        <p>
+          You can delete any task or exam inside StudyMate at any time. To remove all local data, clear StudyMate's
+          storage in your device settings or uninstall the app. Task data is also removed when you use the
+          <strong>Clear done</strong> option or delete items one by one.
+        </p>
+
+        <h2>7. Children's privacy</h2>
+        <p>
+          StudyMate 2027 is not directed at children under 13. We do not knowingly collect personal data from
+          children or anyone else. Because the app collects no data, we have no personal data to delete on request.
+        </p>
+
+        <h2>8. Changes to this policy</h2>
+        <p>
+          If we change this policy, we will post the new version on this page and update the effective date above.
+          A change to the app's data practices will also be reflected in a future app update.
+        </p>
+
+        <h2>9. Contact</h2>
+        <p>
+          Questions about this policy or StudyMate 2027? Open an issue at
+          <a href="https://github.com/vishwa033vish/studymate-2027/issues" target="_blank" rel="noopener"
+            >github.com/vishwa033vish/studymate-2027/issues</a
+          >.
+        </p>
+      </main>
+
+      <p class="footer">StudyMate 2027 · Small steps. Big year.</p>
+    </div>
+  </body>
+</html>

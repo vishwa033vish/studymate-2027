@@ -1,0 +1,11 @@
+{
+  "appId": "com.vishwa033vish.studymate",
+  "appName": "StudyMate 2027",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#f4f0e6"
+  }
+}

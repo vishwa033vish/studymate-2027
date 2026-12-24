@@ -1661,6 +1661,18 @@ body.has-modal {
   font-weight: 700;
 }
 
+.footer-link {
+  color: var(--ink-2);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  white-space: nowrap;
+}
+
+.footer-link:hover {
+  color: var(--ink);
+}
+
 .toast {
   position: fixed;
   z-index: 50;

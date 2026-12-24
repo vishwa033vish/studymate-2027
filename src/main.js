@@ -1,3 +1,4 @@
+import { Capacitor } from '@capacitor/core';
 import './style.css';
 
 const STORAGE_KEY = 'studymate-2027-v1';
@@ -828,9 +829,15 @@ let installAccepted = false;
 let appWasInstalled = false;
 let lastFocusedBeforeHelp = null;
 
+function isNativeApp() {
+  return Capacitor.isNativePlatform();
+}
+
 function isStandalone() {
   return (
-    window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone === true
+    isNativeApp() ||
+    window.matchMedia('(display-mode: standalone)').matches ||
+    window.navigator.standalone === true
   );
 }
 
@@ -843,7 +850,7 @@ function isIOSDevice() {
 
 function updateInstallButton() {
   const installed = isStandalone() || installAccepted || appWasInstalled;
-  els.installBtn.hidden = !import.meta.env.PROD || installed;
+  els.installBtn.hidden = !import.meta.env.PROD || isNativeApp() || installed;
 }
 
 function getInstallInfo() {
@@ -976,7 +983,7 @@ function setupInstall() {
 }
 
 function registerOfflineSupport() {
-  if (!import.meta.env.PROD || !('serviceWorker' in navigator)) return;
+  if (!import.meta.env.PROD || isNativeApp() || !('serviceWorker' in navigator)) return;
 
   const register = () => {
     const base = import.meta.env.BASE_URL;
