@@ -9,6 +9,14 @@ study data on your device.
 **Live app:** https://vishwa033vish.github.io/studymate-2027/  
 **Privacy policy:** https://vishwa033vish.github.io/studymate-2027/privacy.html
 
+## Demo
+
+<p align="center">
+  <img src="docs/demo.gif" alt="Short demo: add a task, start the focus timer, and view the focus chart" width="800">
+</p>
+
+*Demo: add a task, start the focus timer, and view the focus chart. The chart uses sample data.*
+
 ## Screenshots
 
 <table>
@@ -128,6 +136,7 @@ copy.
 ```text
 android/                 Capacitor Android project
 assets/                  App icon and splash screen sources
+docs/                    Demo GIF for the README
 public/                  PWA files, icons and privacy page
 src/                     Web app code and styles
 store/                   Google Play listing kit and screenshots
