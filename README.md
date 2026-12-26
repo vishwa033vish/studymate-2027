@@ -13,10 +13,12 @@ study data on your device.
 
 <table>
   <tr>
-    <td align="center"><img src="store/screenshots/phone-01-plan.png" alt="StudyMate 2027 dashboard with tasks, focus timer and exam countdown" width="220"><br><sub>Your study dashboard</sub></td>
-    <td align="center"><img src="store/screenshots/phone-02-tasks.png" alt="Task list with subjects, due dates and priorities" width="220"><br><sub>Plan your tasks</sub></td>
-    <td align="center"><img src="store/screenshots/phone-03-timer.png" alt="Focus timer with 25 minute focus sessions" width="220"><br><sub>Protect your focus</sub></td>
-    <td align="center"><img src="store/screenshots/phone-04-focus-chart.png" alt="Weekly focus chart with 300 minute goal" width="220"><br><sub>See your rhythm</sub></td>
+    <td align="center"><img src="store/screenshots/phone-01-plan.png" alt="StudyMate 2027 dashboard with tasks, focus timer and exam countdown" width="300"><br><sub>Your study dashboard</sub></td>
+    <td align="center"><img src="store/screenshots/phone-02-tasks.png" alt="Task list with subjects, due dates and priorities" width="300"><br><sub>Plan your tasks</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="store/screenshots/phone-03-timer.png" alt="Focus timer with 25 minute focus sessions" width="300"><br><sub>Protect your focus</sub></td>
+    <td align="center"><img src="store/screenshots/phone-04-focus-chart.png" alt="Weekly focus chart with 300 minute goal" width="300"><br><sub>See your rhythm</sub></td>
   </tr>
 </table>
 
